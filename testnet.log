@@ -1,0 +1,66 @@
+ℹ️  Uploading contract WASM…
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: d5adaa924228e9f6baded7c723bce77e700de333494671d0a7b48f9b9360c9a7
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/d5adaa924228e9f6baded7c723bce77e700de333494671d0a7b48f9b9360c9a7
+ℹ️  Deploying contract using wasm hash 9fdc8eeb9e2c6425336f6678a3c05447aabc35816d125ddcbe9aac86b48ea3d9
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: ae7e92bb0cd27331c1dcfaf7f4e26b8a15174fe21462d9d58f22f0de4b105d8c
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/ae7e92bb0cd27331c1dcfaf7f4e26b8a15174fe21462d9d58f22f0de4b105d8c
+🔗 https://lab.stellar.org/r/testnet/contract/CAVJVWALK55PY5TSQAXJTBRSPENYUHSEOYNTKZJSDQNF6IY777VZPEKM
+✅ Deployed!
+Wallet CAVJVWALK55PY5TSQAXJTBRSPENYUHSEOYNTKZJSDQNF6IY777VZPEKM | Vendor GDUJPEZKXECOVIKOE7XMATVQJ7STBMTCI3LTYRLPHMIB7PQ7W2D5Y3UG
+ℹ️  Simulation identified as read-only. Send by rerunning with `--send=yes`.
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 9dbcd5d4d9657642c249b0ef0ee5aca15783b4a2fd63efc710bf981ada633c46
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/9dbcd5d4d9657642c249b0ef0ee5aca15783b4a2fd63efc710bf981ada633c46
+📅 CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC - Success - Event: TransferWithAmountOnly (transfer), from: "GCPGYJD6SZWXLXCKYB25RXIW2UT6YWSVUFNEW4WM3KKGF6KYCAGTGCYB", to: "CAVJVWALK55PY5TSQAXJTBRSPENYUHSEOYNTKZJSDQNF6IY777VZPEKM", sep0011_asset: "native", amount: "120000000"
+
+Order 1 | pay 6 XLM
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 327ca425752f48fcc44d9585712453297f38bcb4915e941466a26d6415baafca
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/327ca425752f48fcc44d9585712453297f38bcb4915e941466a26d6415baafca
+📅 CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC - Success - Event: [{"symbol":"transfer"},{"address":"CAVJVWALK55PY5TSQAXJTBRSPENYUHSEOYNTKZJSDQNF6IY777VZPEKM"},{"address":"GDUJPEZKXECOVIKOE7XMATVQJ7STBMTCI3LTYRLPHMIB7PQ7W2D5Y3UG"},{"string":"native"}] = {"i128":"60000000"}
+null
+Retry sequence 1 at 2 XLM | expect #3
+❌ error: transaction simulation failed: HostError: Error(Contract, #3)
+Error(Contract, #3): escalating Ok(ScErrorType::Contract) frame-exit to Err
+Order 2 at 5 XLM | expect #5
+❌ error: transaction simulation failed: HostError: Error(Contract, #5)
+Error(Contract, #5): escalating Ok(ScErrorType::Contract) frame-exit to Err
+ℹ️  Simulation identified as read-only. Send by rerunning with `--send=yes`.
+{"agent":"GD2TIIDMVXAYCJB4CQBD5UVRINRYQH2Z256AZMFQO72TOW3PBZGZBJUQ","asset":"CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC","cap":"60000000","next":2,"owner":"GCPGYJD6SZWXLXCKYB25RXIW2UT6YWSVUFNEW4WM3KKGF6KYCAGTGCYB","remaining":"40000000","revoked":false,"vendor":"GDUJPEZKXECOVIKOE7XMATVQJ7STBMTCI3LTYRLPHMIB7PQ7W2D5Y3UG"}
+ℹ️  Simulation identified as read-only. Send by rerunning with `--send=yes`.
+Order 2 | pay 4 XLM
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 88b230f685e5f7d981682d36dd2994f353ae9d62d8cd6e7eb8a4d83489bd0814
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/88b230f685e5f7d981682d36dd2994f353ae9d62d8cd6e7eb8a4d83489bd0814
+📅 CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC - Success - Event: [{"symbol":"transfer"},{"address":"CAVJVWALK55PY5TSQAXJTBRSPENYUHSEOYNTKZJSDQNF6IY777VZPEKM"},{"address":"GDUJPEZKXECOVIKOE7XMATVQJ7STBMTCI3LTYRLPHMIB7PQ7W2D5Y3UG"},{"string":"native"}] = {"i128":"40000000"}
+null
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: d4e16c296345d377bd67f3298e2b28996fea87d433212e92a345ba44151301f2
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/d4e16c296345d377bd67f3298e2b28996fea87d433212e92a345ba44151301f2
+
+❌ error: transaction simulation failed: HostError: Error(Contract, #2)
+Error(Contract, #2): escalating Ok(ScErrorType::Contract) frame-exit to Err
+ℹ️  Simulating transaction…
+ℹ️  Signing transaction: 54a31ed3cda4cdee786c0ea902c0599f730b338bea00b45e2d661ae867ff0c7f
+🌎 Sending transaction…
+✅ Transaction submitted successfully!
+🔗 https://stellar.expert/explorer/testnet/tx/54a31ed3cda4cdee786c0ea902c0599f730b338bea00b45e2d661ae867ff0c7f
+📅 CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC - Success - Event: [{"symbol":"transfer"},{"address":"CAVJVWALK55PY5TSQAXJTBRSPENYUHSEOYNTKZJSDQNF6IY777VZPEKM"},{"address":"GCPGYJD6SZWXLXCKYB25RXIW2UT6YWSVUFNEW4WM3KKGF6KYCAGTGCYB"},{"string":"native"}] = {"i128":"20000000"}
+
+ℹ️  Simulation identified as read-only. Send by rerunning with `--send=yes`.
+ℹ️  Simulation identified as read-only. Send by rerunning with `--send=yes`.
+PASS | vendor 100100000000 -> 100200000000 stroops | wallet 0
